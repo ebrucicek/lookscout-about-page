@@ -1,0 +1,1 @@
+# Lookscout About Page Projesi Bu Repo'da
